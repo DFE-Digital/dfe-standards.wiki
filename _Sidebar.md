@@ -6,7 +6,7 @@ Setup guides
 - Standards manaual
 
 [Architecture & design docs](https://github.com/DFE-Digital/dfe-standards/wiki/Architecture-&-design-docs)
-- Content models
+- [Content models](https://github.com/DFE-Digital/dfe-standards/wiki/Content-models)
 - System design
 
 
