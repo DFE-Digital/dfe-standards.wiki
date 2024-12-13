@@ -12,4 +12,4 @@ Home
 
 
 
-<style>.wiki-custom-sidebar > ul > li > a { font-size: 1.15rem}</style>
+<styles>.wiki-custom-sidebar > a { font-size: 1.15rem !important}</styles>
