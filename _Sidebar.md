@@ -11,3 +11,5 @@ Home
 
 
 
+
+`<style>.wiki-custom-sidebar > ul > li > a { font-size: 1.15rem}</style>`
