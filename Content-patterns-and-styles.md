@@ -5,3 +5,4 @@ This repository will be a tool for content patterns being developed and used in 
 ## Content patterns for standards
 
 ### All standards are uppercased
+For example: Plain Language, Cloud Hosting Platform
